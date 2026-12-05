@@ -56,6 +56,41 @@ test('language switch goes both ways', async ({ page }) => {
   await expect(page.locator('h1')).toBeVisible();
 });
 
+test.describe('english browser', () => {
+  test.use({ locale: 'en-US' });
+
+  test('opens the english version', async ({ page }) => {
+    await page.goto('/');
+    await expect(page).toHaveURL(/\/en\/$/);
+    await page.goto('/#kontakt');
+    await expect(page).toHaveURL(/\/en\/#contact$/);
+    await page.goto('/projekty/st-clare/');
+    await expect(page).toHaveURL(/\/en\/projects\/st-clare\/$/);
+  });
+});
+
+test('polish browser is sent to the polish page', async ({ page }) => {
+  await page.goto('/en/');
+  await expect(page).toHaveURL((url) => new URL(url).pathname === '/');
+  await page.goto('/en/#contact');
+  await expect(page).toHaveURL((url) => {
+    const here = new URL(url);
+    return here.pathname === '/' && here.hash === '#kontakt';
+  });
+  await page.goto('/en/projects/st-clare/');
+  await expect(page).toHaveURL(/\/projekty\/st-clare\/$/);
+});
+
+test('saved language wins over the browser', async ({ page }) => {
+  await page.goto('/');
+  await page.locator('a.lang').click();
+  await expect(page).toHaveURL(/\/en\/$/);
+  await page.goto('/');
+  await expect(page).toHaveURL(/\/en\/$/);
+  await page.goto('/projekty/st-clare/');
+  await expect(page).toHaveURL(/\/en\/projects\/st-clare\/$/);
+});
+
 test('pause holds the slideshow and play advances it', async ({ page }) => {
   await page.clock.install();
   await page.goto('/');
