@@ -76,17 +76,19 @@ html.refract .home .header { background: rgba(244, 243, 240, .42); -webkit-backd
 .slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1.6s; }
 .slide.on { opacity: 1; z-index: 1; }
 .slide img { width: 100%; height: 100%; object-fit: cover; }
-.slides::after { content: ''; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(rgba(0,0,0,.45), transparent 24%, transparent 50%, rgba(0,0,0,.65)); }
-.slide figcaption { position: absolute; left: calc(var(--pad) + 2em); right: var(--pad); bottom: 48px; z-index: 3; color: #f4f3f0; font-weight: 400; text-align: left; }
+.slides::after { content: ''; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(rgba(0,0,0,.45), transparent 24%, transparent 42%, rgba(0,0,0,.78)); }
+.slide figcaption { position: absolute; left: calc(var(--pad) + 60px); right: var(--pad); bottom: 48px; z-index: 3; color: #f4f3f0; font-weight: 400; text-align: left; text-shadow: 0 1px 2px rgba(0,0,0,.65), 0 8px 24px rgba(0,0,0,.45); }
 .slide figcaption a { display: inline-block; max-width: 100%; }
 .slide-title { display: block; font-size: clamp(20px, 2vw, 28px); font-weight: 500; line-height: 1.1; margin-bottom: 6px; }
 .slide:not(.on) figcaption { visibility: hidden; }
-.slides-pause { position: absolute; left: var(--pad); bottom: 48px; z-index: 3; transform: translateY(-1.2em); border: 0; padding: 0; color: #f4f3f0; background: none; cursor: pointer; font-size: 13px; }
+.slides-pause { position: absolute; left: var(--pad); bottom: 40px; z-index: 3; width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border: 1px solid rgba(244, 243, 240, .85); border-radius: 50%; background: rgba(0, 0, 0, .35); color: #f4f3f0; cursor: pointer; font-size: 13px; line-height: 1; }
 
 /* Wstęp */
 .intro { text-align: center; }
 .intro h1 { font-size: clamp(30px, 3.8vw, 48px); max-width: 20em; margin: 0 auto 20px; }
 .intro .muted { max-width: 36em; margin: 0 auto 32px; }
+.intro-call { margin-top: 16px; }
+.intro-call a { border-bottom: 1px solid var(--line); }
 
 /* Portfolio */
 .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 72px 48px; margin-top: 16px; }
@@ -112,11 +114,12 @@ html.refract .home .header { background: rgba(244, 243, 240, .42); -webkit-backd
 .services li { border-top: 1px solid var(--line); padding-top: 20px; }
 .scope-edge, .cards-edge { display: none; }
 .scope-scroll { display: grid; grid-template-columns: repeat(3, minmax(14em, 22em)); width: max-content; max-width: 100%; margin-inline: auto; font-size: 15px; scroll-behavior: auto; }
-.scope-scroll article { display: grid; grid-template-rows: subgrid; grid-row: span 3; border-bottom: 1px solid var(--line); }
+.scope-scroll article { display: grid; grid-template-rows: subgrid; grid-row: span 4; border-bottom: 1px solid var(--line); }
 .scope-scroll article + article { border-left: 1px solid var(--line); }
 .scope-scroll h3 { margin: 0; padding: 18px 28px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 15px; font-weight: 500; color: var(--muted); text-align: left; }
 .scope-scroll .includes { padding: 18px 28px 0; font-weight: 500; }
 .scope-scroll ul { padding: 12px 28px 22px calc(28px + 1.15em); }
+.scope-scroll .ask { justify-self: start; align-self: end; margin: 0 28px 22px; border-bottom: 1px solid currentColor; }
 .scope-scroll li + li { margin-top: 12px; }
 
 /* O mnie */
@@ -139,7 +142,7 @@ html.refract .home .header { background: rgba(244, 243, 240, .42); -webkit-backd
 .form-status.error { color: #a33; }
 
 /* Projekt */
-.project-hero img { width: 100%; height: calc(100vh - 140px); object-fit: cover; cursor: zoom-in; }
+.project-hero img { width: 100%; height: min(68vh, 640px); object-fit: cover; cursor: zoom-in; }
 .project-head { display: grid; grid-template-columns: 2fr 1fr; gap: 64px; padding: 64px 0; text-align: left; }
 .project-head h1 { font-size: clamp(22px, 2.2vw, 30px); margin-bottom: 24px; }
 .meta { display: grid; gap: 16px; align-content: start; font-size: 15px; }
@@ -149,6 +152,7 @@ html.refract .home .header { background: rgba(244, 243, 240, .42); -webkit-backd
 .gallery .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .gallery img { width: 100%; cursor: zoom-in; }
 .back { padding: 56px 0 96px; text-align: left; }
+.back.top { padding: 32px 0 0; }
 .back a { border-bottom: 1px solid var(--line); }
 
 /* Lightbox */
@@ -216,5 +220,6 @@ html.refract .home .header { background: rgba(244, 243, 240, .42); -webkit-backd
 @media (max-width: 760px) {
   .cards, .services, .gallery .pair { grid-template-columns: 1fr; }
   .section { padding-top: 88px; padding-bottom: 88px; }
+  .slides { height: 72svh; min-height: 420px; }
   .project-hero img { height: 60vh; }
 }

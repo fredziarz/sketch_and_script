@@ -33,7 +33,8 @@
     "intro": {
       "heading": "Projektuję domy i wnętrza – od pierwszego szkicu po dokumentację dla wykonawcy.",
       "text": "Najchętniej pracuję w regionie łódzkim, gdzie mogę być na miejscu. Zdalnie projektuję w całej Polsce.",
-      "cta": "Porozmawiajmy o projekcie"
+      "cta": "Porozmawiajmy o projekcie",
+      "call": "albo zadzwoń"
     },
     "portfolio": {
       "label": "Portfolio",
@@ -42,7 +43,7 @@
     "process": {
       "label": "Jak pracuję",
       "heading": "Od pierwszej rozmowy do dokumentacji dla wykonawcy",
-      "text": "Zakres dobieramy do Twoich potrzeb: od samej koncepcji z wizualizacjami po kompletny projekt wykonawczy. Każdy etap kończy się Twoją akceptacją, a w cenie etapu są 2 tury poprawek.",
+      "text": "Zakres dobieramy do Twoich potrzeb: od samej koncepcji z wizualizacjami po kompletny projekt wykonawczy. Każdy etap kończy się Twoją akceptacją, a w cenie etapu są 2 tury poprawek. Same etapy projektowe trwają zwykle około pięciu tygodni.",
       "deliverablesLabel": "Co dostajesz:",
       "steps": [
         {
@@ -116,6 +117,7 @@
           "text": "Wizyty na budowie i wsparcie wykonawcy, by projekt powstał zgodnie z założeniami."
         }
       ],
+      "bridge": "Konkretny zakres dokumentacji jest w pakietach poniżej.",
       "area": "Pracuję w całej Polsce. W regionie łódzkim (Wrząca, Łódź i okolice) jestem na miejscu."
     },
     "packages": {
@@ -126,6 +128,7 @@
       "premium": "Projekt premium",
       "includesConcept": "To, co w Koncepcji, oraz",
       "includesFull": "To, co w Projekcie kompleksowym, oraz",
+      "ask": "Zapytaj o ten pakiet",
       "rows": [
         {
           "label": "Inwentaryzacja pomiarowa (w cenie, do 50 km)",
@@ -274,6 +277,7 @@
       "close": "Zamknij",
       "slide": "Zdjęcie",
       "pause": "Zatrzymaj pokaz zdjęć",
+      "play": "Odtwarzaj pokaz zdjęć",
       "langSwitch": "English version"
     }
   },
@@ -311,7 +315,8 @@
     "intro": {
       "heading": "I design homes and interiors – from the first sketch to drawings your contractor can build from.",
       "text": "I prefer working in the Łódź region, where I can be on site. Remotely, I take on projects across Poland.",
-      "cta": "Let's talk about your project"
+      "cta": "Let's talk about your project",
+      "call": "or call"
     },
     "portfolio": {
       "label": "Portfolio",
@@ -320,7 +325,7 @@
     "process": {
       "label": "Process",
       "heading": "From the first conversation to drawings your contractor can build from",
-      "text": "The scope fits your needs: from a concept with visualisations to a complete construction-ready design. Each stage ends with your approval, and two rounds of changes are included in every stage.",
+      "text": "The scope fits your needs: from a concept with visualisations to a complete construction-ready design. Each stage ends with your approval, and two rounds of changes are included in every stage. The design stages themselves usually take about five weeks.",
       "deliverablesLabel": "What you get:",
       "steps": [
         {
@@ -394,6 +399,7 @@
           "text": "Site visits and contractor support to make sure the design is built as intended."
         }
       ],
+      "bridge": "The exact scope of the drawings is in the packages below.",
       "area": "I work across Poland. In the Łódź region (Wrząca, Łódź and around) I can be on site."
     },
     "packages": {
@@ -404,6 +410,7 @@
       "premium": "Premium design",
       "includesConcept": "Everything in Concept, plus",
       "includesFull": "Everything in the comprehensive design, plus",
+      "ask": "Ask about this package",
       "rows": [
         {
           "label": "Measured survey (included, within 50 km)",
@@ -552,6 +559,7 @@
       "close": "Close",
       "slide": "Image",
       "pause": "Pause the slideshow",
+      "play": "Play the slideshow",
       "langSwitch": "Wersja polska"
     }
   }
