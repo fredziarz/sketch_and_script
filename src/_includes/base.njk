@@ -1,8 +1,34 @@
 {%- set t = home[lang] -%}
 {%- set other = lang | otherLang -%}
 <!DOCTYPE html>
-<html lang="{{ lang }}">
+<html lang="{{ lang }}" data-alt="{{ altUrl }}">
 <head>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var here = root.lang;
+      var alt = root.getAttribute('data-alt');
+      if (!alt || (here !== 'pl' && here !== 'en')) return;
+      var toEn = { 'jak-pracuje': 'process', oferta: 'services', pakiety: 'packages', 'o-mnie': 'about', kontakt: 'contact' };
+      var saved = null;
+      try { saved = localStorage.getItem('lang'); } catch (e) {}
+      var nav = (navigator.language || '').toLowerCase();
+      var want = saved === 'pl' || saved === 'en' ? saved : (nav === 'pl' || nav.slice(0, 3) === 'pl-' ? 'pl' : 'en');
+      if (want !== here) {
+        var id = location.hash.slice(1);
+        var next = id;
+        if (want === 'en' && toEn[id]) next = toEn[id];
+        if (want === 'pl') Object.keys(toEn).some(function (pl) { if (toEn[pl] !== id) return; next = pl; return true; });
+        location.replace(alt + location.search + (next ? '#' + next : ''));
+      }
+      document.addEventListener('click', function (e) {
+        var link = e.target.closest && e.target.closest('a.lang');
+        var pick = link && link.getAttribute('lang');
+        if (pick !== 'pl' && pick !== 'en') return;
+        try { localStorage.setItem('lang', pick); } catch (err) {}
+      });
+    })();
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ pageTitle or t.metaTitle }}</title>
