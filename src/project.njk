@@ -19,6 +19,7 @@ eleventyComputed:
 {%- set hero = p.images[0].src | photo %}
 <div class="project-hero"><img src="{{ hero.src }}" alt="{{ p.images[0].alt }}" style="object-position: {{ hero.position }}" loading="eager" fetchpriority="high"></div>
 <div class="wrap">
+  <p class="back top"><a href="{{ lang | homeUrl }}#portfolio">← {{ t.ui.allProjects }}</a></p>
   <div class="project-head">
     <div>
       <h1>{{ p.title }}</h1>

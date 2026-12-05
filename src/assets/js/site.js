@@ -182,16 +182,26 @@
         const play = () => { timer = setInterval(() => show(current + 1), 6000); };
         const stop = () => { clearInterval(timer); timer = null; };
         if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) play();
-        pause.setAttribute('aria-pressed', String(!timer));
+        const mark = () => {
+            pause.setAttribute('aria-pressed', String(!timer));
+            pause.setAttribute('aria-label', timer ? pause.dataset.labelPause : pause.dataset.labelPlay);
+            pause.textContent = timer ? '❚❚' : '▶';
+        };
+        mark();
         pause.addEventListener('click', () => {
             timer ? stop() : play();
-            pause.setAttribute('aria-pressed', String(!timer));
-            pause.textContent = timer ? '❚❚' : '▶';
+            mark();
         });
-        pause.textContent = timer ? '❚❚' : '▶';
     } else if (pause) {
         pause.hidden = true;
     }
+
+    document.querySelectorAll('a[data-package]').forEach((link) => {
+        link.addEventListener('click', () => {
+            const field = document.querySelector('#contact-form input[name="package"]');
+            if (field) field.value = link.dataset.package;
+        });
+    });
 
     const form = document.getElementById('contact-form');
     if (form) {

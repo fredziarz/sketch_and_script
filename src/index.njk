@@ -21,13 +21,16 @@ eleventyComputed:
     </figcaption>
   </figure>
   {%- endfor %}
-  <button class="slides-pause" type="button" aria-pressed="false" aria-label="{{ t.ui.pause }}">❚❚</button>
+  <button class="slides-pause" type="button" aria-pressed="false" aria-label="{{ t.ui.pause }}" data-label-pause="{{ t.ui.pause }}" data-label-play="{{ t.ui.play }}">❚❚</button>
 </section>
 
 <section class="section wrap intro">
   <h1>{{ t.intro.heading }}</h1>
   <p class="muted">{{ t.intro.text }}</p>
   <a class="btn" href="#{{ t.nav[5].id }}">{{ t.intro.cta }}</a>
+  {%- if site.phone %}
+  <p class="intro-call">{{ t.intro.call }}: <a href="tel:{{ site.phone | replace(' ', '') }}">{{ site.phone }}</a> · <a href="https://wa.me/{{ site.phone | replace(' ', '') | replace('+', '') }}" rel="noopener" target="_blank">WhatsApp</a></p>
+  {%- endif %}
 </section>
 
 <section class="section wrap" id="{{ t.nav[0].id }}">
@@ -39,8 +42,10 @@ eleventyComputed:
     {%- for p in projectList %}
     {%- set pr = p[lang] %}
     <a class="card" href="{{ p.slug | projectUrl(lang) }}">
-      {%- set pic = pr.images[0].src | photo %}
-      <div class="ph"><img src="{{ pic.src }}" alt="{{ pr.images[0].alt }}" style="object-position: {{ pic.position }}" sizes="(min-width: 800px) 50vw, 100vw"></div>
+      {%- set shots = pr.images | selectattr("slideshow") %}
+      {%- set cover = shots[0] if shots | length else pr.images[0] %}
+      {%- set pic = cover.src | photo %}
+      <div class="ph"><img src="{{ pic.src }}" alt="{{ cover.alt }}" style="object-position: {{ pic.position }}" sizes="(min-width: 800px) 50vw, 100vw"></div>
       <h3>{{ pr.title }}</h3>
       <p class="muted">{{ pr.location }}{% if pr.year %}, {{ pr.year }}{% endif %}</p>
     </a>
@@ -80,7 +85,6 @@ eleventyComputed:
     <li><h3>{{ s.title }}</h3><p class="muted">{{ s.text }}</p></li>
     {%- endfor %}
   </ul>
-  <p class="lead">{{ t.services.area }}</p>
 </section>
 
 <section class="section wrap rule" id="{{ t.nav[3].id }}">
@@ -97,6 +101,7 @@ eleventyComputed:
         <li>{{ row.label }}</li>
         {% endif %}{% endfor %}
       </ul>
+      <a class="ask" href="#{{ t.nav[5].id }}" data-package="{{ t.packages.concept }}">{{ t.packages.ask }}</a>
     </article>
     <article>
       <h3>{{ t.packages.full }}</h3>
@@ -106,6 +111,7 @@ eleventyComputed:
         <li>{{ row.label }}</li>
         {% endif %}{% endfor %}
       </ul>
+      <a class="ask" href="#{{ t.nav[5].id }}" data-package="{{ t.packages.full }}">{{ t.packages.ask }}</a>
     </article>
     <article>
       <h3>{{ t.packages.premium }}</h3>
@@ -115,6 +121,7 @@ eleventyComputed:
         <li>{{ row.label }}</li>
         {% endif %}{% endfor %}
       </ul>
+      <a class="ask" href="#{{ t.nav[5].id }}" data-package="{{ t.packages.premium }}">{{ t.packages.ask }}</a>
     </article>
   </div>
   <button type="button" class="scope-edge next" hidden></button>
@@ -143,7 +150,7 @@ eleventyComputed:
       <p class="muted">{{ t.contact.text }}</p>
       <dl class="contact-details">
         <dt>{{ t.contact.emailLabel }}</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
-        {%- if site.phone %}<dt>{{ t.contact.phoneLabel }}</dt><dd><a href="tel:{{ site.phone | replace(' ', '') }}">{{ site.phone }}</a></dd>{% endif %}
+        {%- if site.phone %}<dt>{{ t.contact.phoneLabel }}</dt><dd><a href="tel:{{ site.phone | replace(' ', '') }}">{{ site.phone }}</a> · <a href="https://wa.me/{{ site.phone | replace(' ', '') | replace('+', '') }}" rel="noopener" target="_blank">WhatsApp</a></dd>{% endif %}
         <dt>{{ t.contact.locationLabel }}</dt><dd><a href="{{ site.mapUrl }}" rel="noopener" target="_blank">{{ site.location }}</a></dd>
       </dl>
     </div>
@@ -152,6 +159,7 @@ eleventyComputed:
       <input type="hidden" name="access_key" value="{{ site.web3formsKey }}">
       <input type="hidden" name="subject" value="{{ f.subject }}">
       <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off">
+      <input type="hidden" name="package" value="">
       <label>{{ f.name }} *<input type="text" name="name" autocomplete="name" required></label>
       <label>{{ f.email }} *<input type="email" name="email" autocomplete="email" required></label>
       <label>{{ f.service }}
