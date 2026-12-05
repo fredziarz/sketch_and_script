@@ -33,7 +33,7 @@
     "intro": {
       "heading": "Projektuję domy i wnętrza – od pierwszego szkicu po dokumentację dla wykonawcy.",
       "text": "Najchętniej pracuję w regionie łódzkim, gdzie mogę być na miejscu. Zdalnie projektuję w całej Polsce.",
-      "cta": "Porozmawiajmy o projekcie",
+      "cta": "Napisz do mnie",
       "call": "albo zadzwoń"
     },
     "portfolio": {
@@ -116,9 +116,7 @@
           "title": "Nadzór autorski",
           "text": "Wizyty na budowie i wsparcie wykonawcy, by projekt powstał zgodnie z założeniami."
         }
-      ],
-      "bridge": "Konkretny zakres dokumentacji jest w pakietach poniżej.",
-      "area": "Pracuję w całej Polsce. W regionie łódzkim (Wrząca, Łódź i okolice) jestem na miejscu."
+      ]
     },
     "packages": {
       "label": "Pakiety",
@@ -315,7 +313,7 @@
     "intro": {
       "heading": "I design homes and interiors – from the first sketch to drawings your contractor can build from.",
       "text": "I prefer working in the Łódź region, where I can be on site. Remotely, I take on projects across Poland.",
-      "cta": "Let's talk about your project",
+      "cta": "Write to me",
       "call": "or call"
     },
     "portfolio": {
@@ -398,9 +396,7 @@
           "title": "Design supervision",
           "text": "Site visits and contractor support to make sure the design is built as intended."
         }
-      ],
-      "bridge": "The exact scope of the drawings is in the packages below.",
-      "area": "I work across Poland. In the Łódź region (Wrząca, Łódź and around) I can be on site."
+      ]
     },
     "packages": {
       "label": "Packages",

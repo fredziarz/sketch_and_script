@@ -103,7 +103,7 @@ for (const [name, page] of [['homepage', home], ['en homepage', enHome]]) {
   if (!box || !box[0].includes('object-position: 50% 50%')) fail(`${name}: portrait is not centered`);
 }
 if (!home.includes('/images/fav-icon.png')) fail('homepage: missing mark');
-if (home.includes('https://www.instagram.com/') || enHome.includes('https://www.instagram.com/')) fail('homepage: bare Instagram link');
+if (!home.includes('https://www.instagram.com/') || !enHome.includes('https://www.instagram.com/')) fail('homepage: missing Instagram link');
 if (!home.includes(`Zapytaj o${nbsp}ten pakiet`) || !enHome.includes('Ask about this package')) fail('homepage: missing package ask');
 
 for (const leak of ['_working_files', 'node_modules', 'agent-toolkit', '.agents']) {

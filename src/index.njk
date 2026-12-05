@@ -29,7 +29,7 @@ eleventyComputed:
   <p class="muted">{{ t.intro.text }}</p>
   <a class="btn" href="#{{ t.nav[5].id }}">{{ t.intro.cta }}</a>
   {%- if site.phone %}
-  <p class="intro-call"><a href="tel:{{ site.phone | replace(' ', '') }}">{{ t.intro.call }}: {{ site.phone }}</a></p>
+  <p class="intro-call">{{ t.intro.call }}: <a href="tel:{{ site.phone | replace(' ', '') }}">{{ site.phone }}</a> · <a href="https://wa.me/{{ site.phone | replace(' ', '') | replace('+', '') }}" rel="noopener" target="_blank">WhatsApp</a></p>
   {%- endif %}
 </section>
 
@@ -85,8 +85,6 @@ eleventyComputed:
     <li><h3>{{ s.title }}</h3><p class="muted">{{ s.text }}</p></li>
     {%- endfor %}
   </ul>
-  <p class="lead">{{ t.services.bridge }}</p>
-  <p class="lead">{{ t.services.area }}</p>
 </section>
 
 <section class="section wrap rule" id="{{ t.nav[3].id }}">
@@ -152,7 +150,7 @@ eleventyComputed:
       <p class="muted">{{ t.contact.text }}</p>
       <dl class="contact-details">
         <dt>{{ t.contact.emailLabel }}</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
-        {%- if site.phone %}<dt>{{ t.contact.phoneLabel }}</dt><dd><a href="tel:{{ site.phone | replace(' ', '') }}">{{ site.phone }}</a></dd>{% endif %}
+        {%- if site.phone %}<dt>{{ t.contact.phoneLabel }}</dt><dd><a href="tel:{{ site.phone | replace(' ', '') }}">{{ site.phone }}</a> · <a href="https://wa.me/{{ site.phone | replace(' ', '') | replace('+', '') }}" rel="noopener" target="_blank">WhatsApp</a></dd>{% endif %}
         <dt>{{ t.contact.locationLabel }}</dt><dd><a href="{{ site.mapUrl }}" rel="noopener" target="_blank">{{ site.location }}</a></dd>
       </dl>
     </div>

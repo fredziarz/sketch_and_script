@@ -149,7 +149,6 @@ collections:
                 fields:
                   - { name: title, label: Nazwa, widget: string, i18n: true }
                   - { name: text, label: Opis, widget: text, i18n: true }
-              - { name: area, label: Obszar działania, widget: text, i18n: true }
           - name: packages
             label: Pakiety
             widget: object
