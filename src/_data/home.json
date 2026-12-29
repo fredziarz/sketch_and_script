@@ -66,19 +66,19 @@
         },
         {
           "title": "Wizualizacje 3D",
-          "text": "Na bazie wybranej koncepcji modeluję wnętrze, żebyś zobaczył efekt przed rozpoczęciem prac.",
+          "text": "Na podstawie wybranej koncepcji modeluję wnętrze, tak aby efekt było widać jeszcze przed rozpoczęciem prac.",
           "deliverables": "2 ujęcia na każde pomieszczenie",
           "duration": "ok. 1 tydzień od akceptacji koncepcji"
         },
         {
           "title": "Projekt wykonawczy",
-          "text": "Rysunki, z których ekipa może budować, oraz zestawienie materiałów i wyposażenia z orientacyjnymi cenami.",
+          "text": "Rysunki, z których wykonawca może budować, oraz zestawienie materiałów i wyposażenia z orientacyjnymi cenami.",
           "deliverables": "rzuty, rozwinięcia ścian, rzuty posadzek i sufitów, projekt oświetlenia, plan punktów elektrycznych i hydraulicznych, rysunki zabudów, zestawienie materiałów – w PDF",
           "duration": "ok. 2 tygodnie od akceptacji wizualizacji"
         },
         {
           "title": "Przekazanie",
-          "text": "Omawiamy całość i odpowiadam na pytania. Wykonawców i zakupy wybierasz Ty – masz komplet informacji, żeby zrobić to spokojnie.",
+          "text": "Omawiamy całość i odpowiadam na pytania. Wykonawców i zakupy wybierasz Ty. Masz komplet informacji, które są do tego potrzebne.",
           "deliverables": "komplet dokumentacji i specyfikacja",
           "duration": ""
         }
@@ -120,7 +120,7 @@
     },
     "packages": {
       "label": "Pakiety",
-      "heading": "Projekt skrojony do Twoich potrzeb",
+      "heading": "Zakres dopasowany do projektu",
       "concept": "Koncepcja",
       "full": "Projekt kompleksowy",
       "premium": "Projekt premium",
@@ -228,8 +228,8 @@
     },
     "about": {
       "label": "O mnie",
-      "heading": "Architekt z wykształcenia, projektant z wyboru",
-      "text": "Studiowałem architekturę i projektowałem w pracowniach przy realizacjach w Polsce, Wielkiej Brytanii i Niemczech.\n\nNa co dzień zajmuję się też jakością oprogramowania. Obie dziedziny sprowadzają się do tego samego: zrozumieć, jak ktoś będzie z czegoś korzystał, i dopilnować, żeby to działało.",
+      "heading": "Architektura i projektowanie wnętrz",
+      "text": "Studiowałem architekturę i projektowałem w pracowniach przy realizacjach w Polsce, Wielkiej Brytanii, Niemczech i Australii.\n\nNa co dzień zajmuję się też jakością oprogramowania. Obie dziedziny sprowadzają się do tego samego: zrozumieć, jak ktoś będzie z czegoś korzystał, i dopilnować, żeby to działało.",
       "portrait": "/images/459117262_10210821006277362_820627662947858530_n.webp",
       "portraitAlt": "Michał Wicherek"
     },
@@ -312,7 +312,7 @@
     ],
     "intro": {
       "heading": "I design homes and interiors – from the first sketch to drawings your contractor can build from.",
-      "text": "I prefer working in the Łódź region, where I can be on site. Remotely, I take on projects across Poland.",
+      "text": "I prefer working in the Łódź region, where I can be on site. I also take on projects remotely across Poland.",
       "cta": "Write to me",
       "call": "or call"
     },
@@ -323,7 +323,7 @@
     "process": {
       "label": "Process",
       "heading": "From the first conversation to drawings your contractor can build from",
-      "text": "The scope fits your needs: from a concept with visualisations to a complete construction-ready design. Each stage ends with your approval, and two rounds of changes are included in every stage. The design stages themselves usually take about five weeks.",
+      "text": "The scope is set to what you need: from a concept with visualisations to a complete construction-ready design. Each stage ends with your approval, and two rounds of changes are included in every stage. The design stages themselves usually take about five weeks.",
       "deliverablesLabel": "What you get:",
       "steps": [
         {
@@ -346,7 +346,7 @@
         },
         {
           "title": "3D visualisations",
-          "text": "Based on the chosen concept I model the space, so you see the result before work starts.",
+          "text": "Based on the chosen concept I model the space, so the result is visible before work on site starts.",
           "deliverables": "2 views of every room",
           "duration": "about 1 week from concept approval"
         },
@@ -358,14 +358,14 @@
         },
         {
           "title": "Handover",
-          "text": "We go through everything and I answer your questions. You choose contractors and products – with everything you need to do it calmly.",
+          "text": "We go through everything and I answer your questions. You choose contractors and products. You have the full documentation to make those decisions.",
           "deliverables": "complete documentation and specification",
           "duration": ""
         }
       ],
       "extra": {
         "title": "Design supervision and support (optional)",
-        "text": "Site visits, answering contractors' questions, approving substitutes and, on request, help with shopping and coordinating selected elements."
+        "text": "Site visits, answering contractors' questions, approving substitutes and, on request, help with purchasing and coordinating selected elements."
       }
     },
     "services": {
@@ -400,7 +400,7 @@
     },
     "packages": {
       "label": "Packages",
-      "heading": "A project shaped around what you need",
+      "heading": "Scope matched to the project",
       "concept": "Concept",
       "full": "Comprehensive design",
       "premium": "Premium design",
@@ -508,8 +508,8 @@
     },
     "about": {
       "label": "About",
-      "heading": "Architect by training, designer by choice",
-      "text": "I studied architecture and have worked in design studios on projects in Poland, the United Kingdom and Germany.\n\nI also work in software quality assurance. Both come down to the same thing: understanding how someone will use something, and making sure it holds up.",
+      "heading": "Architecture and interior design",
+      "text": "I studied architecture and have worked in design studios on projects in Poland, the United Kingdom, Germany and Australia.\n\nI also work in software quality assurance. Both come down to the same thing: understanding how someone will use something, and making sure it holds up.",
       "portrait": "/images/459117262_10210821006277362_820627662947858530_n.webp",
       "portraitAlt": "Michał Wicherek"
     },
